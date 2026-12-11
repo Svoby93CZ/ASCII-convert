@@ -26,6 +26,16 @@ v telefonu, bez internetu a bez odesílání dat.
 
 *Animovaný „donut“ z úvodní obrazovky – klasika ASCII artu, vykreslená stejným rendererem jako vaše fotky.*
 
+## Náhledy
+
+<p>
+  <img src="docs/screenshots/01-hlavni-obrazovka.jpg" width="180" alt="Hlavní obrazovka ASCII Studia s animovaným donutem">
+  <img src="docs/screenshots/02-editor-styl.jpg" width="180" alt="Editor ASCII artu, záložka Styl">
+  <img src="docs/screenshots/03-editor-paleta-modrotisk.jpg" width="180" alt="Editor s paletou Modrotisk">
+  <img src="docs/screenshots/04-ziva-ascii-kamera.jpg" width="180" alt="Živá ASCII kamera">
+  <img src="docs/screenshots/05-export.jpg" width="180" alt="Možnosti exportu ASCII artu">
+</p>
+
 ## Funkce
 
 - **Fotky z galerie** přes systémový výběr fotek (nepotřebuje žádné oprávnění) a **sdílení
